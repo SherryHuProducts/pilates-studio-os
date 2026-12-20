@@ -163,7 +163,8 @@ The system handles the underlying data and knowledge relationships.
 - [x] Knowledge and movement standards
 - [x] Movement templates
 - [x] Initial Reformer Essential movement library
-- [ ] Anatomy knowledge expansion
+- [x] Anatomy source governance and first verified ankle-dorsiflexion chain
+- [ ] Anatomy knowledge expansion beyond the first reviewed chain
 - [ ] Movement library expansion
 - [ ] Knowledge retrieval layer
 - [ ] REST API layer

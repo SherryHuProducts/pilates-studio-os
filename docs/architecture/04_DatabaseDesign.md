@@ -1330,7 +1330,10 @@ name
 anatomy_type
 parent_id
 description
+body_region
 status
+review_status
+version_number
 ```
 
 Possible `anatomy_type` values:
@@ -1339,6 +1342,7 @@ Possible `anatomy_type` values:
 body_region
 bone
 joint
+joint_action
 muscle
 muscle_group
 connective_tissue
@@ -1366,7 +1370,70 @@ A future version may split anatomy into more specialized tables.
 
 ---
 
-## 14.2 `knowledge.movement_anatomy`
+## 14.2 `knowledge.anatomy_relationships`
+
+Stores explicit graph relationships between anatomy entities.
+
+Key columns:
+
+```text
+id
+subject_anatomy_id
+object_anatomy_id
+relationship_type
+evidence_type
+review_status
+notes
+```
+
+Initial relationship types:
+
+```text
+contains
+performs
+occurs_at
+crosses
+opposes
+stabilizes
+part_of
+```
+
+Rules:
+
+* `direct_source` and `derived` evidence must never be conflated.
+* Every published relationship requires one or more field-level source references.
+* Subject and object must be different canonical entities.
+
+---
+
+## 14.3 `knowledge.anatomy_source_references`
+
+Provides field-level citations with native foreign keys.
+
+Each row targets exactly one of:
+
+```text
+knowledge.anatomy
+knowledge.anatomy_relationships
+```
+
+Key columns:
+
+```text
+id
+anatomy_id
+anatomy_relationship_id
+knowledge_source_id
+field_name
+source_location
+evidence_type
+review_status
+notes
+```
+
+---
+
+## 14.4 `knowledge.movement_anatomy`
 
 Join table.
 
