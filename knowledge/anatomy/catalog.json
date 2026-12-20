@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2026-12-19",
+  "entities": [
+    {
+      "code": "ANAT-MG-001",
+      "canonical_name": "Ankle Dorsiflexors",
+      "localized_names": {"en": "Ankle Dorsiflexors", "zh-CN": "踝背屈肌群"},
+      "anatomy_type": "muscle_group",
+      "body_region": "lower_leg_and_ankle",
+      "status": "in_review",
+      "review_status": "source_checked",
+      "file": "knowledge/anatomy/muscles/ANAT-MG-001_ankle_dorsiflexors.md",
+      "media": ["SRC-MEDIA-GRAY-TA-002"],
+      "source_ids": ["SRC-ANAT-VT-001", "SRC-ANAT-OS-2013"]
+    },
+    {
+      "code": "ANAT-MUS-001",
+      "canonical_name": "Tibialis Anterior",
+      "localized_names": {"en": "Tibialis Anterior", "zh-CN": "胫骨前肌"},
+      "anatomy_type": "muscle",
+      "body_region": "anterior_leg",
+      "status": "in_review",
+      "review_status": "source_checked",
+      "file": "knowledge/anatomy/muscles/ANAT-MUS-001_tibialis_anterior.md",
+      "media": ["SRC-MEDIA-GRAY-TA-002"],
+      "source_ids": ["SRC-ANAT-VT-001", "SRC-ANAT-OS-2013", "SRC-ANAT-GRAY-1918", "SRC-ANAT-NCBI-TA-2023"]
+    },
+    {
+      "code": "ANAT-ACT-001",
+      "canonical_name": "Ankle Dorsiflexion",
+      "localized_names": {"en": "Ankle Dorsiflexion", "zh-CN": "踝背屈"},
+      "anatomy_type": "joint_action",
+      "body_region": "ankle",
+      "status": "in_review",
+      "review_status": "source_checked",
+      "file": "knowledge/anatomy/joint-actions/ANAT-ACT-001_ankle_dorsiflexion.md",
+      "media": [],
+      "source_ids": ["SRC-ANAT-OS-2013", "SRC-ANAT-NCBI-TA-2023"]
+    },
+    {
+      "code": "ANAT-JNT-001",
+      "canonical_name": "Talocrural Joint",
+      "localized_names": {"en": "Talocrural Joint (Ankle Joint)", "zh-CN": "距小腿关节（踝关节）"},
+      "anatomy_type": "joint",
+      "body_region": "ankle",
+      "status": "in_review",
+      "review_status": "source_checked",
+      "file": "knowledge/anatomy/joints/ANAT-JNT-001_talocrural_joint.md",
+      "media": ["SRC-MEDIA-GRAY-ANKLE-355"],
+      "source_ids": ["SRC-ANAT-OS-2013", "SRC-ANAT-GRAY-1918"]
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "ANAT-MG-001",
+      "relationship_type": "contains",
+      "object": "ANAT-MUS-001",
+      "evidence_type": "direct_source",
+      "review_status": "source_checked",
+      "source_ids": ["SRC-ANAT-VT-001", "SRC-ANAT-OS-2013"]
+    },
+    {
+      "subject": "ANAT-MUS-001",
+      "relationship_type": "performs",
+      "object": "ANAT-ACT-001",
+      "evidence_type": "direct_source",
+      "review_status": "source_checked",
+      "source_ids": ["SRC-ANAT-OS-2013", "SRC-ANAT-NCBI-TA-2023"]
+    },
+    {
+      "subject": "ANAT-ACT-001",
+      "relationship_type": "occurs_at",
+      "object": "ANAT-JNT-001",
+      "evidence_type": "direct_source",
+      "review_status": "source_checked",
+      "source_ids": ["SRC-ANAT-OS-2013"]
+    }
+  ],
+  "movement_relationships": [
+    {
+      "movement_code": "REF-ESS-001-V03",
+      "relationship_type": "recruits",
+      "anatomy_code": "ANAT-MG-001",
+      "evidence_type": "direct_source",
+      "review_status": "unreviewed",
+      "source_ids": ["SRC-STOTT-MANUAL-REF-ESS-ZH"],
+      "notes": "Existing page-27 claim retained but not promoted to source_checked until a qualified reviewer records the exact edition/ISBN and confirms the wording."
+    }
+  ]
+}

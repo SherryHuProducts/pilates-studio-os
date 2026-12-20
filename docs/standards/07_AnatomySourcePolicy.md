@@ -1,7 +1,7 @@
 # Anatomy Source Policy
 
 Version:
-1.0.0
+1.1.0
 
 Status:
 Stable
@@ -96,10 +96,25 @@ Tibialis Anterior
 
 # 4. Primary Anatomy Source（主要解剖学来源）
 
-MyPilatesStudio Anatomy Knowledge V1.0 优先使用：
+MyPilatesStudio Anatomy Knowledge V1.0 优先使用许可清晰、允许商业再利用的开放教材。
 
-OpenStax
-Anatomy & Physiology
+当前可再利用的主要来源：
+
+```text
+Applied Human Anatomy
+Virginia Tech Publishing
+CC BY 4.0
+https://doi.org/10.21061/applied-human-anatomy
+```
+
+OpenStax `Anatomy and Physiology` 第一版网页存在许可冲突：历史 Preface 标注 CC BY 4.0，但当前页面的 Footer 与 Reuse Notice 标注 CC BY-NC-SA 4.0，并要求商业或 AI 使用申请许可。
+
+因此在获得 OpenStax 书面确认前：
+
+* OpenStax 只作为事实核验与定位来源
+* 不复制 OpenStax 原文或图片进入商业产品
+* 来源记录必须标为 `license_conflict`
+* 不得标为可商业再利用的 `open_license`
 
 作为主要基础解剖学来源。
 
@@ -699,8 +714,14 @@ MyPilatesStudio Anatomy Knowledge V1.0 采用：
 Pilates Movement Source
 → STOTT Pilates Manual
 
-Primary Anatomy Source
-→ Open-license anatomy reference selected for V1.0
+Primary Reusable Anatomy Source
+→ Virginia Tech Applied Human Anatomy (CC BY 4.0)
+
+Secondary Fact Verification
+→ OpenStax Anatomy and Physiology (license conflict; link and verify only)
+
+Current Secondary Reference
+→ NCBI Bookshelf / StatPearls (verification only; no redistribution)
 
 Terminology Standard
 → FIPAT / Terminologia Anatomica
@@ -709,7 +730,13 @@ Secondary Verification
 → Authoritative anatomy education/reference sources
 ```
 
-具体来源版本及 License 必须在实际录入 Anatomy Data 前确认。
+具体来源版本及 License 必须在实际录入 Anatomy Data 前确认。来源清单、URL、许可和审核状态保存在：
+
+```text
+knowledge/sources/registry.json
+```
+
+任何图片必须拥有独立的来源记录与文件校验值。公有领域图片仍应记录作者、原始作品、来源页面与适用地域说明。
 
 ---
 

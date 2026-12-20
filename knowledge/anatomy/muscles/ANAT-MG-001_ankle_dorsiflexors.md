@@ -1,293 +1,75 @@
 # ANAT-MG-001 — Ankle Dorsiflexors（踝背屈肌群）
 
----
+Version: 1.1.0
 
-# Document Information
+Status: In Review
 
-Version:
-1.0.0
+Review status: Source Checked
 
-Status:
-Draft
+Expert reviewer: Required before publication
 
-Author:
-Xinlei Hu
+Last updated: 2026-12-19
 
-Reviewer:
+## Identity
 
-Last Updated:
-2026-08-12
+- Canonical name: Ankle Dorsiflexors
+- Chinese name: 踝背屈肌群
+- Type: Functional muscle group
+- Region: Anterior leg and ankle
+- Stable code: `ANAT-MG-001`
 
----
+## Verified definition
 
-# Identity（基本信息）
+The ankle dorsiflexors are the anterior-compartment muscles that contribute to lifting the front of the foot toward the leg at the talocrural joint. This is a functional grouping; it is not a separate anatomical structure.
 
-Muscle Group Code:
-ANAT-MG-001
+Source checked against:
 
-Chinese Name:
-踝背屈肌群
+- `SRC-ANAT-VT-001`, Applied Human Anatomy, Hip Girdle and Lower Limb chapter.
+- `SRC-ANAT-OS-2013`, Anatomy and Physiology, §11.6 and §9.5. The OpenStax license conflict recorded in the source registry applies; this wording is an original summary, not copied text.
 
-English Name:
-Ankle Dorsiflexors
+## Members
 
-Canonical Name:
-Ankle Dorsiflexors
+| Entity | Role in this group | Evidence | Review |
+|---|---|---|---|
+| `ANAT-MUS-001` Tibialis anterior（胫骨前肌） | Member; contributes to dorsiflexion | Direct source | Source checked |
+| Extensor hallucis longus（拇长伸肌） | Member; contributes to raising the forefoot | Direct source | Source checked; entity not yet created |
+| Extensor digitorum longus（趾长伸肌） | Member; contributes to raising the forefoot | Direct source | Source checked; entity not yet created |
+| Fibularis tertius（第三腓骨肌） | Variable member of the anterior compartment | Direct source | Source checked; entity not yet created |
 
-Aliases:
-Dorsiflexors of the Ankle
+The source specifically notes that fibularis tertius is not present in every person. The catalog therefore must not present it as universally present.
 
-Body Region:
-Lower Leg / Ankle
+## Anatomy graph
 
----
+```text
+ANAT-MG-001 Ankle Dorsiflexors
+  └─ contains → ANAT-MUS-001 Tibialis Anterior
+                    └─ performs → ANAT-ACT-001 Ankle Dorsiflexion
+                                          └─ occurs_at → ANAT-JNT-001 Talocrural Joint
+```
 
-# Classification（分类）
+Only the first muscle entity has been completed in this verified slice. The other named members remain explicit gaps rather than inferred records.
 
-Group Type:
-Functional
+## Pilates relationship
 
-Parent Group:
-Anterior Compartment of the Leg
+The existing movement record links `REF-ESS-001-V03` Heels on Bar to this muscle group and cites page 27 of a user-owned Chinese STOTT Reformer Essential manual.
 
----
+That link remains `unreviewed` because the repository does not yet record the manual's ISBN/printing or a qualified reviewer. It must not be expanded into a direct STOTT claim about tibialis anterior. The official Merrithew page `SRC-STOTT-WEB-HEEL-BAR-2017` confirms the exercise name and demonstration only; it does not verify the manual's muscle-recruitment statement.
 
-# Definition（定义）
+## Image
 
-Value:
+![Public-domain Gray's Anatomy plate highlighting tibialis anterior](../../../public/images/anatomy/tibialis-anterior-gray-public-domain.png)
 
-参与踝关节背屈，使足前部向小腿前方抬起的功能性肌群。
+Image source: `SRC-MEDIA-GRAY-TA-002`. Public-domain historical plate; used for orientation, not as the sole evidence for modern terminology or function.
 
-小腿前侧肌群总体参与踝关节背屈。
+## Source locations
 
-Source:
-OpenStax Anatomy & Physiology, Section 11.6
+- `SRC-ANAT-VT-001`: Lower Limb chapter; anterior leg compartment review and answer key.
+- `SRC-ANAT-OS-2013`: §11.6, “Muscles That Move the Feet and Toes”; §9.5, “Dorsiflexion and Plantar Flexion.”
+- `SRC-STOTT-MANUAL-REF-ESS-ZH`: page 27 claim awaiting edition and expert verification.
+- `SRC-STOTT-WEB-HEEL-BAR-2017`: official public page confirming the exercise identity only.
 
----
+## Editorial boundary
 
-# Member Muscles（组成肌肉）
-
-## Primary Members（主要成员）
-
-### Muscle 1
-
-Muscle:
-Tibialis Anterior（胫骨前肌）
-
-Source:
-OpenStax Anatomy & Physiology, Section 11.6
-
----
-
-### Muscle 2
-
-Muscle:
-Extensor Hallucis Longus（拇长伸肌）
-
-Source:
-OpenStax Anatomy & Physiology, Section 11.6
-
----
-
-### Muscle 3
-
-Muscle:
-Extensor Digitorum Longus（趾长伸肌）
-
-Source:
-OpenStax Anatomy & Physiology, Section 11.6
-
----
-
-## Additional Members（其他成员）
-
-### Muscle 1
-
-Muscle:
-Fibularis Tertius（第三腓骨肌）
-
-Context:
-
-属于小腿前侧肌群，与 Extensor Digitorum Longus 相关。
-
-OpenStax 指出该肌肉并非所有个体均存在。
-
-Source:
-OpenStax Anatomy & Physiology, Section 11.6
-
----
-
-# Joint Relationships（关节关系）
-
-## Related Joints（相关关节）
-
-- Joint:
-  Ankle Joint（踝关节）
-
-  Source:
-  OpenStax Anatomy & Physiology, Section 9.5
-
----
-
-# Actions（肌群作用）
-
-## Action 1
-
-Joint:
-Ankle Joint
-
-Action:
-Ankle Dorsiflexion（踝背屈）
-
-Role:
-Primary
-
-Source:
-OpenStax Anatomy & Physiology, Sections 9.5, 11.6
-
----
-
-# Functional Role（功能作用）
-
-### Function 1
-
-Value:
-
-参与抬起足前部，使足背向小腿前方靠近。
-
-Source:
-OpenStax Anatomy & Physiology, Sections 9.5, 11.6
-
----
-
-# Pilates Movement Relationships（普拉提动作关系）
-
-## Directly Referenced Movements（教材直接提及）
-
-### Movement 1
-
-Movement:
-REF-ESS-001-V03 Heels on Bar
-
-Relationship:
-保持双脚姿势
-
-Movement Phase:
-Footwork movement cycle
-
-Contraction Type:
-Not specified
-
-Source:
-STOTT Pilates Reformer Essential Manual（Chinese Edition）, P27
-
----
-
-# AI Search Metadata
-
-## Keywords
-
-- Ankle Dorsiflexors
-- Ankle Dorsiflexion
-- 踝背屈肌群
-- 踝背屈
-- Lower Leg
-- Anterior Compartment
-
----
-
-## Search Aliases
-
-- Dorsiflexors of the Ankle
-- Ankle Dorsiflexor Group
-- 踝关节背屈肌群
-- 背屈肌群
-
----
-
-## Related Anatomy Entities
-
-### Muscles
-
-- Tibialis Anterior
-- Extensor Hallucis Longus
-- Extensor Digitorum Longus
-- Fibularis Tertius
-
-### Joints
-
-- Ankle Joint
-
-### Joint Actions
-
-- Ankle Dorsiflexion
-
-### Related Muscle Groups
-
-- Ankle Plantar Flexors
-
----
-
-# References（参考资料）
-
-## Anatomy Sources
-
-### Reference 1
-
-Source:
-OpenStax Anatomy & Physiology
-
-Edition:
-First Edition
-
-Chapter / Section:
-11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs
-
-Pages:
-Web edition / Section 11.6
-
-License:
-CC BY 4.0
-
-Access Date:
-2026-08-12
-
----
-
-### Reference 2
-
-Source:
-OpenStax Anatomy & Physiology
-
-Edition:
-First Edition
-
-Chapter / Section:
-9.5 Types of Body Movements
-
-Pages:
-Web edition / Section 9.5
-
-License:
-CC BY 4.0
-
-Access Date:
-2026-08-12
-
----
-
-## Pilates Sources
-
-### Reference 1
-
-Source:
-STOTT Pilates Reformer Essential Manual（Chinese Edition）
-
-Program:
-Reformer Essential
-
-Movement:
-REF-ESS-001-V03 Heels on Bar
-
-Pages:
-27
+- Direct anatomy fact: the listed anterior-compartment muscles contribute to raising the forefoot.
+- Direct Pilates fact pending human review: V03 recruits the ankle dorsiflexor group.
+- Derived relationship, not a STOTT claim: V03 may involve tibialis anterior because the group contains that muscle.
